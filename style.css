@@ -1,0 +1,112 @@
+/* Configurações básicas */
+body {
+    background-color: #3f2a68; /* Roxo escuro */
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    padding: 20px;
+    text-align: center;
+}
+
+header {
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+.logo {
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
+/* Área de decisão principal */
+.decision-box {
+    background-color: #331f50; /* Roxo um pouco mais claro para destaque */
+    padding: 40px 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+.slogan {
+    font-size: 3em;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.input-area {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+#question-input {
+    padding: 15px;
+    width: 60%;
+    border: 2px solid #a37dd6; /* Borda roxa clara */
+    border-radius: 5px 0 0 5px;
+    font-size: 1.1em;
+    background-color: #2b1a40;
+    color: #fff;
+    outline: none;
+}
+
+#submit-button {
+    padding: 15px 25px;
+    background-color: #a37dd6; /* Cor de destaque (Submit) */
+    color: #331f50;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#submit-button:hover {
+    background-color: #7d5aa6;
+}
+
+/* Área de Resultado */
+.result-area {
+    min-height: 50px;
+    margin-top: 30px;
+    font-size: 2em;
+    font-weight: bold;
+    color: #ffcc00; /* Cor para destacar a resposta */
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Botões Extras */
+#retry-button, #chaos-mode-toggle {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: 2px solid #ffcc00;
+    background-color: transparent;
+    color: #ffcc00;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+#retry-button:hover, #chaos-mode-toggle:hover {
+    background-color: #ffcc00;
+    color: #3f2a68;
+}
+
+.hidden {
+    display: none;
+}
